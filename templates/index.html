@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GovBox | Local Governance Suggestion Box</title>
+    <!-- Links to our CSS file (we will style this on Day 7) -->
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <!-- Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">GovBox</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="submit.html">Submit Suggestion</a></li>
+            <li><a href="track.html">Track Status</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <header class="page-header">
+            <h1>Community Suggestions</h1>
+            <p>Voice local issues, upvote priorities, and track civic action in your ward.</p>
+        </header>
+
+        <!-- Filter Row -->
+        <section class="filter-bar">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="roads">Roads</option>
+                <option value="water">Water Supply</option>
+                <option value="sanitation">Sanitation</option>
+                <option value="streetlights">Streetlights</option>
+                <option value="other">Other</option>
+            </select>
+
+            <input type="text" id="ward-filter" placeholder="Filter by Ward (e.g., Ward 4)">
+        </section>
+
+        <!-- Public Feed of Suggestion Cards -->
+        <section class="suggestion-feed">
+
+            <!-- Placeholder Card 1 -->
+            <article class="suggestion-card">
+                <div class="card-content">
+                    <span class="badge category">Streetlights</span>
+                    <span class="badge status">In Progress</span>
+                    <h2>Fix Broken Streetlights on MG Road</h2>
+                    <p>Three streetlights near the main bus stop have been out for two weeks, making the road unsafe at night.</p>
+                    <small class="meta">Ward 4 • Tracking ID: WARD-1042 • Submitted 2 days ago</small>
+                </div>
+                <div class="card-upvote">
+                    <button class="upvote-btn">▲ 14</button>
+                </div>
+            </article>
+
+            <!-- Placeholder Card 2 -->
+            <article class="suggestion-card">
+                <div class="card-content">
+                    <span class="badge category">Sanitation</span>
+                    <span class="badge status">Submitted</span>
+                    <h2>Add Covered Dustbins Near Market Square</h2>
+                    <p>Open garbage piles are attracting stray animals near the vegetable market entrance.</p>
+                    <small class="meta">Ward 7 • Tracking ID: WARD-1043 • Submitted 1 day ago</small>
+                </div>
+                <div class="card-upvote">
+                    <button class="upvote-btn">▲ 9</button>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GovBox — Digital Suggestion Box for Local Governance</p>
+    </footer>
+
+</body>
+</html>
