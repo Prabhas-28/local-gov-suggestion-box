@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Status | GovBox</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <!-- Same Top Navigation Bar -->
+    <nav class="navbar">
+        <div class="logo">GovBox</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="submit.html">Submit Suggestion</a></li>
+            <li><a href="track.html">Track Status</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <header class="page-header">
+            <h1>Track Your Suggestion</h1>
+            <p>Enter your unique Tracking ID to check the latest progress and official remarks.</p>
+        </header>
+
+        <!-- Tracking ID Search Bar (Uses GET because we are searching/reading data) -->
+        <section class="track-search">
+            <form action="/track" method="GET" class="search-form">
+                <input
+                    type="text"
+                    id="tracking_id"
+                    name="tracking_id"
+                    placeholder="Enter Tracking ID (e.g., WARD-1042)"
+                    required
+                >
+                <button type="submit" class="btn-primary">Track</button>
+            </form>
+        </section>
+
+        <!-- Placeholder Result Card (Will become dynamic in Week 2) -->
+        <section class="track-result">
+            <article class="result-card">
+                <div class="result-header">
+                    <span class="badge category">Streetlights</span>
+                    <span class="tracking-code">ID: WARD-1042</span>
+                </div>
+
+                <h2>Fix Broken Streetlights on MG Road</h2>
+                <p class="meta">Ward 4 • Submitted 2 days ago</p>
+
+                <!-- 4-Step Status Progress Indicator -->
+                <div class="status-tracker">
+                    <h3>Current Progress</h3>
+                    <ol class="progress-steps">
+                        <li class="step completed">Submitted</li>
+                        <li class="step completed">Under Review</li>
+                        <li class="step active">In Progress</li>
+                        <li class="step">Resolved</li>
+                    </ol>
+                </div>
+
+                <!-- Official Remark Box -->
+                <div class="official-remark">
+                    <h3>Official Remark</h3>
+                    <p>Electrician team has been assigned to Ward 4. Replacement bulbs are scheduled to be installed within 48 hours.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GovBox — Digital Suggestion Box for Local Governance</p>
+    </footer>
+
+</body>
+</html>
