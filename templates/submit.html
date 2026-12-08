@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Suggestion | GovBox</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+    <!-- Same Top Navigation Bar as index.html -->
+    <nav class="navbar">
+        <div class="logo">GovBox</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="submit.html">Submit Suggestion</a></li>
+            <li><a href="track.html">Track Status</a></li>
+            <li><a href="admin.html">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Form Container -->
+    <main class="container">
+        <header class="page-header">
+            <h1>Submit a Suggestion</h1>
+            <p>Report a local issue or share an idea to improve your ward.</p>
+        </header>
+
+        <section class="form-section">
+            <!-- action="/submit" and method="POST" will connect to Flask in Week 2 -->
+            <form action="/submit" method="POST" class="suggestion-form">
+
+                <!-- Title -->
+                <div class="form-group">
+                    <label for="title">Suggestion Title *</label>
+                    <input type="text" id="title" name="title" placeholder="e.g., Repair potholes near Main Market" required>
+                </div>
+
+                <!-- Category Dropdown -->
+                <div class="form-group">
+                    <label for="category">Category *</label>
+                    <select id="category" name="category" required>
+                        <option value="" disabled selected>Select a category</option>
+                        <option value="Roads">Roads</option>
+                        <option value="Water Supply">Water Supply</option>
+                        <option value="Sanitation">Sanitation</option>
+                        <option value="Streetlights">Streetlights</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <!-- Ward / Area -->
+                <div class="form-group">
+                    <label for="ward">Ward / Area *</label>
+                    <input type="text" id="ward" name="ward" placeholder="e.g., Ward 4 - MG Road" required>
+                </div>
+
+                <!-- Detailed Description -->
+                <div class="form-group">
+                    <label for="description">Description *</label>
+                    <textarea id="description" name="description" rows="5" placeholder="Describe the issue clearly, including landmarks if helpful..." required></textarea>
+                </div>
+
+                <!-- Anonymous Checkbox -->
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="anonymous" name="anonymous" value="yes">
+                    <label for="anonymous">Submit Anonymously (hide my name from the public feed)</label>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-primary">Submit Suggestion</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GovBox — Digital Suggestion Box for Local Governance</p>
+    </footer>
+
+</body>
+</html>
